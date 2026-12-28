@@ -1,7 +1,7 @@
 title: Liz Flyntz
 description: Artist, curator, designer, researcher, writer. I design experiences and conversations about architecture, video, pedagogy, technology, and archives.
 url: https://lizflyntz.net
-baseurl: ""
+baseurl: "/lizflyntz.net"   # preview address; set back to "" when lizflyntz.net points here
 lang: en
 
 markdown: kramdown
