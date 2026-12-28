@@ -1,0 +1,4 @@
+<footer class="footer">
+  <span class="footer-label">Elsewhere</span>
+  {% for l in site.elsewhere %}<a href="{{ l.url }}">{{ l.title }}</a>{% unless forloop.last %}<span class="dot" aria-hidden="true">·</span>{% endunless %}{% endfor %}
+</footer>

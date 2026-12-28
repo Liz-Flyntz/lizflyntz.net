@@ -1,0 +1,21 @@
+- label: Related
+  columns:
+  - Date
+  - Title
+  - Venue
+  - Section
+  rows:
+  - date: '2026-11-23'
+    title: 'Siân Evans, “Creative Labor: Archive Fever and AI”'
+    venue: BmoreArt
+    meta: Press
+    url: '#todo'
+    image: archive-fever-figure-ground
+    caption: BmoreArt on Archive Fever & AI
+  - date: '[date?]'
+    title: 'Archive Fever & AI: Whither the Archive in the Language of the Large Model?'
+    venue: Archival Futurism (Medium)
+    meta: Writing
+    url: /archivefeverandai/
+    image: archive-fever-figure-ground
+    caption: A convening on generative AI, archival practice, and found text

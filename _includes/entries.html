@@ -1,0 +1,35 @@
+{% comment %}
+  Renders a dated table. Pass `table` (label, columns, rows).
+  Each row: date, title (or title_html), venue, venue_italic, meta, url, image, caption.
+  Rows expand on hover or keyboard focus to show the caption and image.
+  Pass `static=true` for tables whose rows never expand (a schedule, say).
+{% endcomment %}
+{% assign t = include.table %}
+<section class="entries{% if include.static %} entries--static{% endif %}"{% if t.label %} aria-label="{{ t.label }}"{% endif %}>
+  {% if t.label %}<h2 class="label">{{ t.label }}</h2>{% endif %}
+  <div class="entries-head" aria-hidden="true">
+    {% for c in t.columns %}<span>{{ c }}</span>{% endfor %}
+  </div>
+  <ol class="entries-list">
+    {% for r in t.rows %}
+    {% assign has_detail = false %}
+    {% unless include.static %}{% if r.caption or r.image %}{% assign has_detail = true %}{% endif %}{% endunless %}
+    <li class="entry{% if has_detail %} entry--detail{% endif %}"{% if has_detail and r.url == nil %} tabindex="0"{% endif %}>
+      <div class="entry-line">
+        <span class="entry-date">{{ r.date }}</span>
+        <span class="entry-title">{% if r.url %}<a href="{{ r.url | relative_url }}">{% if r.title_html %}{{ r.title_html }}{% else %}{{ r.title }}{% endif %}</a>{% else %}{% if r.title_html %}{{ r.title_html }}{% else %}{{ r.title }}{% endif %}{% endif %}</span>
+        <span class="entry-venue">{% if r.venue_italic %}<em>{{ r.venue }}</em>{% else %}{{ r.venue }}{% endif %}</span>
+        <span class="entry-meta">{{ r.meta }}</span>
+      </div>
+      {% if has_detail %}
+      <div class="entry-detail">
+        <div class="entry-detail-inner">
+          {% if r.image %}<img src="{{ '/assets/img/' | append: r.image | append: '-thumb.jpg' | relative_url }}" alt="{{ r.alt | default: '' }}" width="240" height="160" loading="lazy">{% endif %}
+          {% if r.caption %}<p class="entry-caption">{{ r.caption }}</p>{% endif %}
+        </div>
+      </div>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</section>

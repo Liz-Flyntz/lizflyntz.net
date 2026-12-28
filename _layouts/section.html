@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<h1 class="page-title">{{ page.title }}</h1>
+{% if page.intro %}<p class="intro">{{ page.intro }}</p>{% endif %}
+{{ content }}
+{% for t in site.data[page.data] %}
+  {% include entries.html table=t %}
+{% endfor %}

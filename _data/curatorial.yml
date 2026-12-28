@@ -1,0 +1,152 @@
+- label: null
+  columns:
+  - Year
+  - Title
+  - Venue
+  - Format / role
+  rows:
+  - date: '2024'
+    title: 'Curtis Schreier: Swamp Alps'
+    venue: Yes We Cannibal Gallery, Baton Rouge
+    meta: Exhibition
+    url: /swampalps
+    image: swamp-alps
+    caption: '[caption?]'
+  - date: '2022'
+    title: Save the Art Barn!
+    venue: Antioch College, Yellow Springs
+    meta: Exhibition
+    caption: '[caption?]'
+  - date: '2022'
+    title: The Exquisite Moving Corpse
+    venue: Microscope Gallery, New York
+    meta: Screening
+    caption: '[caption?]'
+  - date: '2021'
+    title: 'The Space Expanding Room: Ant Farm Antioch Art Building in VR'
+    venue: Mozilla Hubs
+    meta: VR exhibition
+    image: afaab
+    caption: '[caption?]'
+  - date: '2021'
+    title: 'Fractal Feedback: Tony Conrad’s Film Feedback in VR'
+    venue: Mozilla Hubs; AFAAB
+    meta: Hybrid screening
+    caption: '[caption?]'
+  - date: '2018'
+    title: 'Astral Projections: Short Works by Victoria Keddie'
+    venue: Project 1628, Baltimore
+    meta: Screening
+    caption: '[caption?]'
+  - date: '2018'
+    title: 'Chip Lord: Environmental Video, Ant Farm to the Present'
+    venue: Microscope Gallery, Brooklyn
+    meta: Screening
+    url: /chiplordantfarm-1
+    caption: '[caption?]'
+  - date: '2016'
+    title: 'The Present Is the Form of All Life: The Time Capsules of Ant Farm and LST'
+    venue: Pioneer Works, Brooklyn
+    meta: Curator, with Gabriel Florenz
+    url: /the-present-is-the-form-of-all-life
+    image: present-is-the-form-installation
+    caption: '[caption?]'
+  - date: 2014–2016
+    title: 'Send Blank Tape: Radical Software Magazine and Early Video Distribution'
+    venue: Pioneer Works; Sight Unseen; UnionDocs; Squeaky Wheel
+    meta: Touring installation
+    url: /send-blank-tape-radical-software-magazine-and-early-video-distribution
+    image: send-blank-tape
+    caption: '[caption?]'
+  - date: '2015'
+    title: 'Ira Schneider: Video Aufnehmen'
+    venue: Microscope Gallery, Brooklyn
+    meta: Screening
+    url: /ira-schneider-video-aufnehmen
+    caption: '[caption?]'
+  - date: '2013'
+    title: 'MediaCity 4: MediaCities Exhibition'
+    venue: 743 Main Street, Buffalo
+    meta: Exhibition coordinator
+    caption: '[caption?]'
+  - date: '2013'
+    title: Time Mutations II
+    venue: University at Buffalo Art Gallery
+    meta: Exhibition
+    url: /time-mutations-ii
+    caption: '[caption?]'
+  - date: '2012'
+    title: BYOB
+    venue: Burchfield Penney Art Center, Buffalo
+    meta: Screening
+    url: /byob-buffalo
+    image: byob
+    caption: '[caption?]'
+  - date: '2011'
+    title: 'Time Mutations: Vertical Horizons'
+    venue: Nietzsche Gedächtnishalle, Weimar
+    meta: Exhibition
+    url: /time-mutations-vertical-horizons
+    caption: '[caption?]'
+  - date: '2011'
+    title: Occupy the Screen
+    venue: Various locations, Buffalo
+    meta: Screening
+    caption: '[caption?]'
+  - date: '2011'
+    title: 'Exchange Stories: Economics, Labor, and Interchange Explored in the Moving Image'
+    venue: Hallwalls, Buffalo
+    meta: Organizer, moderator
+    caption: '[caption?]'
+  - date: '2010'
+    title: 'Scajaquada: Beyond the Multitude'
+    venue: Gallery 464, Buffalo
+    meta: Co-curated
+    caption: '[caption?]'
+  - date: '2008'
+    title: B Be-In
+    venue: Various locations, Buffalo
+    meta: Co-curated festival
+    caption: '[caption?]'
+  - date: '2007'
+    title: Feel This Dead Vibration
+    venue: Current Gallery, Baltimore
+    meta: Exhibition
+    caption: '[caption?]'
+  - date: '2007'
+    title: Sloganeers
+    venue: DCAC, Washington, DC
+    meta: Exhibition
+    url: /sloganeers
+    image: sloganeers
+    caption: '[caption?]'
+  - date: '2007'
+    title: Current Canyon Festival
+    venue: Current Gallery, Baltimore
+    meta: Music, performance
+    caption: '[caption?]'
+  - date: '2006'
+    title: Cream Team
+    venue: Homo a gogo Festival, Olympia
+    meta: Co-curated installation
+    caption: '[caption?]'
+  - date: 2005–2008
+    title: Music and Performance Curator
+    venue: Current Gallery, Baltimore
+    meta: Position
+    caption: '[caption?]'
+  - date: '2005'
+    title: Craft Pathos
+    venue: Maryland Art Place, Baltimore
+    meta: Exhibition
+    caption: '[caption?]'
+  - date: '2005'
+    title: Transmodern Age Festival
+    venue: Baltimore
+    meta: Co-curated festival
+    caption: '[caption?]'
+  - date: '2004'
+    title: Women in the Director’s Chair
+    venue: DC Underground Film Festival, Washington
+    meta: Co-curated screening
+    caption: '[caption?]'

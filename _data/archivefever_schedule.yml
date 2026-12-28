@@ -1,0 +1,37 @@
+- label: Schedule
+  columns:
+  - Time
+  - Session
+  - Room
+  - Format
+  rows:
+  - date: 9:30–9:45 am
+    title: Welcome
+    venue: —
+    meta: —
+    caption: '[caption?]'
+  - date: 9:45 am–12:15 pm
+    title: 'Session 1: The Archive Under Pressure'
+    venue: Theatre 2
+    meta: Panel
+    caption: '[caption?]'
+  - date: 12:15–1:45 pm
+    title: Lunch break
+    venue: —
+    meta: —
+    caption: '[caption?]'
+  - date: 1:45–4:15 pm
+    title: 'Session 2: Found Text as Method'
+    venue: Theatre 2
+    meta: Panel
+    caption: '[caption?]'
+  - date: 4:15–4:30 pm
+    title: Break
+    venue: —
+    meta: —
+    caption: '[caption?]'
+  - date: 4:30–5:30 pm
+    title: Articulations, Victoria Keddie
+    venue: Theatre 1
+    meta: Live sound performance
+    caption: '[caption?]'

@@ -1,0 +1,101 @@
+- label: null
+  columns:
+  - Date
+  - Title
+  - Venue
+  - Type
+  rows:
+  - date: '2026-06-12'
+    title: Artist Housing Inc. Turns 40
+    venue: BmoreArt
+    meta: Article
+    url: '#todo'
+    caption: '[caption?]'
+  - date: '2025'
+    title: 'Material as Collaborator: Tina Girouard: SIGN-IN'
+    title_html: 'Material as Collaborator: <em>Tina Girouard: SIGN-IN</em>'
+    venue: Afterimage 52:2
+    venue_italic: true
+    meta: Review
+    url: /publications/material-as-collaborator-tina-girouard-sign-in
+    image: tina-girouard-documentation
+    caption: 'Exhibition review: Tina Girouard: SIGN-IN at CARA'
+  - date: '2024'
+    title: Community Government Survival Guide
+    venue: Antioch College Alumni Board
+    meta: Guide, co-creator
+    url: /publications/community-government-survival-guide
+    image: community-government-survival-guide-cover
+    caption: '[caption?]'
+  - date: '2023-06-19'
+    title: 'Spatial Feedback: The Ant Farm Antioch College Art Building in VR, with Catalina Alvarez'
+    venue: C&C ’23
+    meta: Paper
+    url: /publications/spatial-feedback-the-ant-farm-antioch-college-art-building-in-vr
+    image: spatial-feedback-render
+    caption: '[caption?]'
+  - date: '2023'
+    title: 'Retroactive Dystopias: Wipe Cycle and the Antioch Interactive Experiment'
+    venue: Afterimage 50:4
+    venue_italic: true
+    meta: Essay
+    url: /publications/antiochinteractiveexperiment
+    image: wipe-cycle
+    caption: '[caption?]'
+  - date: '2021-07-20'
+    title: Punk Preservationists Envision Reuse for Ant Farm Building at Antioch College, with Tim Noble
+    venue: Docomomo US
+    meta: Article
+    url: '#todo'
+    caption: '[caption?]'
+  - date: '2020'
+    title: 'Ant Farm’s Visions for 2020: A Wilderness of Tomorrows'
+    venue: Vesper No. 3
+    venue_italic: true
+    meta: Essay
+    url: /publications/2020visionvesper
+    caption: '[caption?]'
+  - date: '2020'
+    title: A Weekend with the Videofreex
+    venue: Afterimage 47:1
+    venue_italic: true
+    meta: Essay
+    url: /publications/videofreexafterimage
+    image: videofreex-maple-tree-farm
+    caption: '[caption?]'
+  - date: '2020'
+    title: 'Epicurean Endocrinology: An Advertisement, with Byron Rich'
+    venue: Drain
+    venue_italic: true
+    meta: Artist project
+    url: /publications/drainmagazine
+    caption: '[caption?]'
+  - date: '2019'
+    title: 'Bad Mirror: A Conversation with Jacob Kassay'
+    venue: Afterimage 46:2
+    venue_italic: true
+    meta: Interview
+    url: '#todo'
+    caption: '[caption?]'
+  - date: '2016'
+    title: 'The Present Is the Form of All Life: The Time Capsules of Ant Farm and LST'
+    venue: Pioneer Works Press
+    meta: Book, co-editor
+    url: /publications/the-present-is-the-form-of-all-life-the-book
+    image: present-is-the-form-cover
+    caption: '[caption?]'
+  - date: '2015'
+    title: 'Send Blank Tape: Radical Software Magazine and Early Video Distribution Networks'
+    venue: Intercourse No. 3
+    venue_italic: true
+    meta: Essay
+    url: /publications/send-blank-tape-radical-software-magazine-and-early-video-distribution-networks-in-intercourse-magazine
+    image: send-blank-tape
+    caption: '[caption?]'
+  - date: '2014'
+    title: '[Millie Chen review — title?]'
+    venue: Afterimage 42:2
+    venue_italic: true
+    meta: Review
+    url: '#todo'
+    caption: '[caption?]'

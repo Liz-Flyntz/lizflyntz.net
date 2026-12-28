@@ -1,0 +1,37 @@
+- label: null
+  columns:
+  - Term
+  - Course
+  - Institution
+  - Notes
+  rows:
+  - date: Spring 2026
+    title: Networked Art
+    venue: Johns Hopkins University
+    meta: —
+    url: '#todo'
+    caption: '[caption?]'
+  - date: Spring, Fall 2025
+    title: User Experience Design
+    venue: Johns Hopkins University
+    meta: —
+    url: '#todo'
+    caption: '[caption?]'
+  - date: Spring 2025
+    title: 'Video +/− Art: The Collision of Feedback and Broadcast'
+    venue: Johns Hopkins University
+    meta: Medium series ↗
+    url: '#todo'
+    caption: '[caption?]'
+  - date: Aug–Dec 2022
+    title: Designing for Interactivity
+    venue: Antioch College
+    meta: Guest artist and instructor
+    url: '#todo'
+    caption: '[caption?]'
+  - date: Aug–Dec 2022
+    title: Networked Art and the History of Media Art Innovation at Antioch
+    venue: Antioch College
+    meta: Guest artist and instructor
+    url: '#todo'
+    caption: '[caption?]'

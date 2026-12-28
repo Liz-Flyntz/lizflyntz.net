@@ -1,0 +1,7 @@
+---
+layout: default
+---
+<p class="statement">Artist, curator, designer, researcher, writer. I design experiences and conversations about architecture, video, pedagogy, technology, and archives.</p>
+{% for t in site.data.home %}
+  {% include entries.html table=t %}
+{% endfor %}

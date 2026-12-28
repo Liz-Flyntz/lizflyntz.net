@@ -1,0 +1,47 @@
+- label: Now
+  columns:
+  - Date
+  - Title
+  - Venue
+  - Section
+  rows:
+  - date: 2024–
+    title: Rhythms of Inflation
+    venue: Antioch-Columbia Pneumatic Campus archive
+    meta: 01 Research
+    url: '#todo'
+    caption: '[caption?]'
+  - date: '2026-11-07'
+    title: Archive Fever & AI
+    venue: Parkway Theatre, Baltimore
+    meta: 01 Research
+    url: /archivefeverandai/
+    image: archive-fever-figure-ground
+    caption: A convening on generative AI, archival practice, and found text
+  - date: 2026-09 → 11
+    title: Guest Researcher and Artist, Interaction Design
+    venue: Chalmers / University of Gothenburg
+    meta: 01 Research
+    caption: '[caption?]'
+- label: Latest
+  columns:
+  - Date
+  - Title
+  - Venue
+  - Section
+  rows:
+  - date: '2026-06-12'
+    title: Artist Housing Inc. Turns 40
+    venue: BmoreArt
+    meta: 05 Writing
+    url: '#todo'
+    caption: '[caption?]'
+  - date: '2025'
+    title: 'Material as Collaborator: Tina Girouard: SIGN-IN'
+    title_html: 'Material as Collaborator: <em>Tina Girouard: SIGN-IN</em>'
+    venue: Afterimage 52:2
+    venue_italic: true
+    meta: 05 Writing
+    url: /publications/material-as-collaborator-tina-girouard-sign-in
+    image: tina-girouard-documentation
+    caption: 'Exhibition review: Tina Girouard: SIGN-IN at CARA'

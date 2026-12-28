@@ -1,0 +1,45 @@
+- label: Related
+  columns:
+  - Date
+  - Title
+  - Venue
+  - Section
+  rows:
+  - date: '2023-06-19'
+    title: 'Spatial Feedback: AFAAB in VR, with Catalina Alvarez'
+    venue: C&C ’23
+    meta: Writing
+    url: /publications/spatial-feedback-the-ant-farm-antioch-college-art-building-in-vr
+    image: spatial-feedback-render
+    caption: '[caption?]'
+  - date: '2022-10-08'
+    title: Docomomo US tour
+    venue: Docomomo US
+    meta: Press
+    url: '#todo'
+    caption: '[caption?]'
+  - date: '2022-07-19'
+    title: '[WYSO story — title?]'
+    venue: WYSO
+    meta: Press
+    url: '#todo'
+    caption: '[caption?]'
+  - date: '2021-07-20'
+    title: Punk Preservationists Envision Reuse for Ant Farm Building, with Tim Noble
+    venue: Docomomo US
+    meta: Writing
+    url: '#todo'
+    caption: '[caption?]'
+  - date: 2021-07
+    title: 'The Space Expanding Room: AFAAB in VR'
+    venue: Mozilla Hubs
+    meta: Curatorial Projects
+    url: /afaab/
+    image: afaab
+    caption: '[caption?]'
+  - date: 2021-05
+    title: '[Antioch College story — title?]'
+    venue: Antioch College
+    meta: Press
+    url: '#todo'
+    caption: '[caption?]'

@@ -1,0 +1,37 @@
+title: Liz Flyntz
+description: Artist, curator, designer, researcher, writer. I design experiences and conversations about architecture, video, pedagogy, technology, and archives.
+url: https://lizflyntz.net
+baseurl: ""
+lang: en
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+permalink: pretty
+
+nav:
+  - { num: "01", title: Research, url: /research/ }
+  - { num: "02", title: Teaching, url: /teaching/ }
+  - { num: "03", title: Experiments + Artworks, url: /experiments-artworks/ }
+  - { num: "04", title: Curatorial Projects, url: /curatorial-projects/ }
+  - { num: "05", title: Writing, url: /publications/ }
+
+elsewhere:
+  - { title: Email, url: "#todo" }
+  - { title: Substack, url: "#todo" }
+  - { title: Bluesky, url: "#todo" }
+  - { title: Medium, url: "#todo" }
+  - { title: Google Scholar, url: "#todo" }
+  - { title: ORCID, url: "#todo" }
+  - { title: Are.na, url: "#todo" }
+
+cv_url: "#todo"
+program_url: "#todo"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - tools/

@@ -1,0 +1,128 @@
+- label: null
+  columns:
+  - Year
+  - Title
+  - With
+  - Type
+  rows:
+  - date: 2021–
+    title: The Collaboration Agreement
+    venue: —
+    meta: Framework, template
+    url: /collaborationagreement
+    caption: '[caption?]'
+  - date: 2020–
+    title: Ant Farm Antioch Art Building (AFAAB)
+    venue: Catalina Alvarez, Tim Noble
+    meta: Preservation
+    url: /afaab/
+    image: afaab
+    caption: '[caption?]'
+  - date: 2017–2020
+    title: Epicurean Endocrinology
+    venue: Byron Rich
+    meta: Bio-art, performance
+    url: /epicurean-endocrinology
+    caption: '[caption?]'
+  - date: '2009'
+    title: Das Perfekt
+    venue: Sofia Dona
+    meta: Exhibition, Weimar
+    url: /das-perfekt
+    image: das-perfekt
+    caption: '[caption?]'
+  - date: '[year?]'
+    title: Antipodal
+    venue: '[with?]'
+    meta: '[type?]'
+    url: /antipodal
+    image: antipodal
+    caption: '[caption?]'
+- label: Exhibitions and screenings
+  columns:
+  - Year
+  - Title
+  - Venue
+  - Format
+  rows:
+  - date: '2025'
+    title: TV Toss
+    venue: New Works Festival, Baltimore
+    meta: Screening
+    caption: '[caption?]'
+  - date: '2024'
+    title: Mirroring 8mm
+    venue: Parkway Theater, Baltimore
+    meta: Screening
+    caption: '[caption?]'
+  - date: '2020'
+    title: 'Emerge: Eating at the Edges'
+    venue: Arizona State University, Mesa
+    meta: Epicurean Endocrinology
+    caption: '[caption?]'
+  - date: '2019'
+    title: Epicurean Endocrinology and the Endless Economics of Plastics
+    venue: Espacio en Blanco, Monterrey
+    meta: Epicurean Endocrinology
+    caption: '[caption?]'
+  - date: '2019'
+    title: Wicket Leaks
+    venue: Flux Factory, Brooklyn
+    meta: Group exhibition
+    caption: '[caption?]'
+  - date: '2019'
+    title: Kitchen/Lab
+    venue: Genspace, Brooklyn
+    meta: Group exhibition
+    caption: '[caption?]'
+  - date: '2019'
+    title: Groping in the Dark
+    venue: Museum of Contemporary Art Tucson
+    meta: Group exhibition
+    caption: '[caption?]'
+  - date: '2019'
+    title: The Future of Food
+    venue: Usagi Gallery, Brooklyn
+    meta: Group exhibition
+    caption: '[caption?]'
+  - date: '2018'
+    title: 'Edited: Reimagining Sexual Reproduction, Fertility and the Future'
+    venue: The SciArt Cabinets Gallery, Toronto
+    meta: Group exhibition
+    caption: '[caption?]'
+  - date: '2018'
+    title: New Directions
+    venue: Duane Hall Art Gallery, Allegheny College
+    meta: Group exhibition
+    caption: '[caption?]'
+  - date: '2013'
+    title: Time Mutations II
+    venue: Center for Visual Arts, SUNY Buffalo
+    meta: Group exhibition
+    caption: '[caption?]'
+  - date: '2011'
+    title: 'Time Mutations: Vertical Horizons'
+    venue: Bauhaus University Weimar
+    meta: Group exhibition
+    caption: '[caption?]'
+  - date: '2011'
+    title: Mass Appeal
+    venue: Center for the Arts, SUNY Buffalo
+    meta: Group exhibition
+    caption: '[caption?]'
+  - date: '2010'
+    title: Rapture vs. Rupture
+    venue: Hallwalls, Buffalo
+    meta: Group exhibition
+    caption: '[caption?]'
+  - date: '2009'
+    title: Das Perfekt, with Sofia Dona
+    venue: Ernst-Neufert-Haus, Weimar
+    meta: Exhibition
+    image: das-perfekt
+    caption: '[caption?]'
+  - date: 2009–2013
+    title: Exhibiting member
+    venue: CEPA Gallery, Buffalo
+    meta: Membership
+    caption: '[caption?]'

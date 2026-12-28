@@ -1,0 +1,38 @@
+- label: null
+  columns:
+  - Date
+  - Title
+  - Venue
+  - Type
+  rows:
+  - date: 2024–
+    title: Rhythms of Inflation
+    venue: Antioch-Columbia Pneumatic Campus archive (1970–1973)
+    meta: Documentary libretto
+    url: '#todo'
+    caption: '[caption?]'
+  - date: In development
+    title: 'The Recursive Archive: Re-Modeling the Antioch-Columbia Pneumatic Campus'
+    venue: —
+    meta: Model, re-enactment, film
+    url: '#todo'
+    caption: '[caption?]'
+  - date: '2026'
+    title: 'Blowing Up Modernism: Pneumatic Architecture, Cybernetics, and Experimental Pedagogy at Antioch-Columbia (1970–1973)'
+    venue: Docomomo Journal (submitted)
+    venue_italic: true
+    meta: Article
+    url: '#todo'
+    caption: '[caption?]'
+  - date: '2026-11-07'
+    title: 'Archive Fever & AI: Found Text and Creative Practice in the Age of Generative AI'
+    venue: Johns Hopkins University; Parkway Theatre, Baltimore
+    meta: Convener, lead PI
+    url: /archivefeverandai/
+    image: archive-fever-figure-ground
+    caption: A convening on generative AI, archival practice, and found text
+  - date: 2026-09 → 11
+    title: Guest Researcher and Artist, Interaction Design and Software Engineering
+    venue: Chalmers / University of Gothenburg
+    meta: Appointment
+    caption: '[caption?]'

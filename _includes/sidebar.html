@@ -1,0 +1,14 @@
+<header class="sidebar">
+  <a class="name" href="{{ '/' | relative_url }}">Liz<br>Flyntz</a>
+  <nav class="nav" aria-label="Sections">
+    <ol>
+      {% for item in site.nav %}
+      <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.section == item.url %} aria-current="page"{% endif %}><span class="num">{{ item.num }}</span>{{ item.title }}</a></li>
+      {% endfor %}
+    </ol>
+  </nav>
+  <div class="side-links">
+    <a href="{{ site.cv_url }}">CV</a>
+    <a class="program" href="{{ site.program_url }}">Program, design studio ↗</a>
+  </div>
+</header>
