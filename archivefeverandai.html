@@ -25,7 +25,7 @@ permalink: /archivefeverandai/
 <p>The eight people gathered for this convening are approaching this question of what generative "artificial intelligence" systems mean for archives (and thus for knowledge production, for facts, and for human choices) from different angles. Some are building the infrastructure directly, rethinking institutional access and design for a digital record, and its implications. Some are working on the problem tactically, treating AI and data systems as a new locus of control, sometimes dressed up as innovation or convenience. Others are asking what gets lost, appropriated, irrevocably altered, when highly specific and contingent human output gets passed through a system whose design works on flattening and smoothing inputs and outputs. Finally, one is working from inside the noise itself, treating signal failure and residue as the material, the differentiator, and the innately human core of the human/machine creative dyad.</p>
 <p>Read more about the convening and its participants on Archival Futurism ↗</p>
 </div>
-{% include entries.html table=site.data.archivefever_schedule[0] static=true %}
+{% assign t = site.data.archivefever_schedule[0] %}{% include entries.html table=t static="yes" %}
 <div class="prose people">
 <h2 class="session">Session 1: The Archive Under Pressure</h2>
 <p class="meta">9:45 am–12:15 pm, Theatre 2</p>
@@ -71,5 +71,5 @@ A live sound performance by Victoria Keddie</p>
 <p>Each performance is durational and site-specific, incorporating the acoustic and architectural properties of its setting as an active compositional force. The works unfold through gradual transformations, where fragments of speech, pitch, and tone evolve in time, exposing the mechanical and human limits of articulation.</p>
 <p>Across its iterations, the series treats utterance as both a sonic and spatial event—an act that resonates within and beyond the boundaries of language, duration, and the architectures that contain it.</p>
 </div>
-{% include entries.html table=site.data.archivefever_related[0] %}
+{% assign t = site.data.archivefever_related[0] %}{% include entries.html table=t %}
 <p class="credit">Hosted by the Film and Media Studies Program, Johns Hopkins University. Funded by the JHU Sesquicentennial Awards Program, Envisioning the Future Award.</p>

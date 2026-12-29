@@ -15,4 +15,4 @@ permalink: /afaab/
 </dl>
 <figure class="figure figure--wide"><img src="{{ '/assets/img/afaab.jpg' | relative_url }}" alt="" width="1400" height="935"><figcaption>Ant Farm Antioch Art Building. [photo credit?]</figcaption></figure>
 <div class="prose"><p>[Project description: text from the current /afaab page, carried over with the audit fixes.]</p></div>
-{% include entries.html table=site.data.afaab_related[0] %}
+{% assign t = site.data.afaab_related[0] %}{% include entries.html table=t %}
